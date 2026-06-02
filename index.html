@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>随笔 · 简单页面</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      min-height: 100vh;
+      font-family: "Segoe UI", system-ui, sans-serif;
+      background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+      color: #e8e8e8;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem;
+    }
+    main {
+      max-width: 32rem;
+      text-align: center;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 1rem;
+      padding: 2.5rem 2rem;
+      backdrop-filter: blur(8px);
+    }
+    h1 {
+      font-size: 1.75rem;
+      font-weight: 600;
+      margin-bottom: 0.75rem;
+      color: #fff;
+    }
+    p {
+      line-height: 1.7;
+      opacity: 0.9;
+      margin-bottom: 1.5rem;
+    }
+    time {
+      display: block;
+      font-size: 0.875rem;
+      opacity: 0.6;
+    }
+    a {
+      color: #7fdbff;
+      text-decoration: none;
+    }
+    a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>你好，世界</h1>
+    <p>这是一页随手写的 HTML，放在 Cursor_project 仓库里。</p>
+    <p><a href="https://github.com/foxyobbo/Cursor_project">GitHub 仓库</a></p>
+    <time id="date"></time>
+  </main>
+  <script>
+    document.getElementById("date").textContent =
+      "今天：" + new Date().toLocaleDateString("zh-CN", { dateStyle: "full" });
+  </script>
+</body>
+</html>
